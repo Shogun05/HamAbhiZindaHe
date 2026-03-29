@@ -1,0 +1,11 @@
+patient_id,gestational_age_weeks,birth_weight_grams,days_of_life,bpd_grade,sex,mri_lung_volume_ml,trachea_diameter_mm,fio2_at_36wks,respiratory_support_type
+P001,32,1650,7,none,F,78,6.3,0.25,CPAP
+P002,31,1500,10,mild,M,72,6.1,0.30,NIV
+P003,30,1400,14,mild,F,68,5.8,0.32,NIV
+P004,29,1250,18,moderate,M,60,5.6,0.40,SIMV
+P005,28,1100,21,moderate,F,56,5.4,0.45,SIMV
+P006,27,980,24,moderate,M,52,5.2,0.50,SIMV
+P007,26,870,28,severe,F,45,5.0,0.65,HFOV
+P008,25,760,30,severe,M,40,4.8,0.70,HFOV
+P009,24,680,34,severe,F,36,4.6,0.75,HFOV
+P010,33,1850,5,none,M,85,6.6,0.23,CPAP

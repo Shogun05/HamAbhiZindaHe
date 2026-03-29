@@ -1,0 +1,6 @@
+BPD-Neo-data.zip
+.venv/
+**/__pycache__/**
+neo-vent-env/.pytest_cache
+*/__pycache__/*
+*.pyc
